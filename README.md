@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@alirezamika](https://github.com/alirezamika) in [alirezamika/autoscraper](https://github.com/alirezamika/autoscraper).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # AutoScraper: A Smart, Automatic, Fast and Lightweight Web Scraper for Python
 
 ![img](https://user-images.githubusercontent.com/17881612/91968083-5ee92080-ed29-11ea-82ec-d99ec85367a5.png)
